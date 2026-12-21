@@ -1,0 +1,14 @@
+{
+  "_help": "Extra map items. 'lines' are latitude/longitude lines (layer = chip id). 'points' belong to the 'points' layer. Names here can be linked to questions automatically.",
+  "lines": [
+    {"layer": "toc", "label": "Tropic of Cancer", "name": "Tropic of Cancer", "axis": "lat", "value": 23.5, "color": "#e08a1e"},
+    {"layer": "ist", "label": "IST", "name": "IST meridian", "axis": "lon", "value": 82.5, "color": "#8a4fd0"}
+  ],
+  "points": [
+    {"name": "Indira Point", "lat": 6.75, "lon": 93.85},
+    {"name": "Kanyakumari", "lat": 8.08, "lon": 77.55},
+    {"name": "Guhar Moti", "lat": 23.7, "lon": 68.12},
+    {"name": "Kibithu", "lat": 28.2, "lon": 97.0},
+    {"name": "Indira Col", "lat": 35.5, "lon": 76.8}
+  ]
+}
