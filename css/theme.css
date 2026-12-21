@@ -1,0 +1,37 @@
+/* ===== THEME: change colours, fonts, sizes here. No JavaScript needed. ===== */
+:root{
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --radius: 12px;
+  --map-height: 58vh;
+
+  /* page */
+  --bg:#f6f5f1; --fg:#1d1d1b; --muted:#6b6a63; --card:#ffffff; --border:#d6d3c8;
+  --accent:#1d4ed8; --accent-fg:#ffffff;
+  --ok:#2a9d4a; --bad:#d64545;
+
+  /* map */
+  --sea:#a9c9e8;
+  --land:#f7f4ec;          /* Indian states / world countries */
+  --land-line:#8e5aa8;     /* state borders */
+  --neighbour:#e3dccf;     /* neighbouring countries (India map) */
+  --neighbour-line:#8a8678;
+  --river:#2f7fc1;
+  --hl:#f6b04a;            /* places linked to the current question */
+  --done:#bfe6c6;          /* answered correctly */
+  --wrong:#f3b3b3;         /* answered wrongly */
+  --selected-line:#1d4ed8;
+  --label:#1d1d1b; --label-halo:#f7f4ec;
+  --point:#d6336c;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#15171a; --fg:#ececea; --muted:#9a9a94; --card:#202327; --border:#3a3d41; --accent:#6ea0ff; --accent-fg:#0b1220;
+    --ok:#4cc26e; --bad:#ef6a6a; --sea:#1d3550; --land:#3a3a33; --neighbour:#2c2d2b; --neighbour-line:#6b6a63;
+    --river:#5aa9ec; --hl:#c98a2b; --done:#2f5a3a; --wrong:#6b3535; --label:#ececea; --label-halo:#15171a; --land-line:#b58ad0;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#15171a; --fg:#ececea; --muted:#9a9a94; --card:#202327; --border:#3a3d41; --accent:#6ea0ff; --accent-fg:#0b1220;
+  --ok:#4cc26e; --bad:#ef6a6a; --sea:#1d3550; --land:#3a3a33; --neighbour:#2c2d2b; --neighbour-line:#6b6a63;
+  --river:#5aa9ec; --hl:#c98a2b; --done:#2f5a3a; --wrong:#6b3535; --label:#ececea; --label-halo:#15171a; --land-line:#b58ad0;
+}
