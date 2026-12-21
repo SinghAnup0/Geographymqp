@@ -1,0 +1,596 @@
+{
+  "chapters": [
+    {
+      "sheet": "General Introduction",
+      "title": "General Introduction",
+      "group": "India",
+      "mode": "india",
+      "layers": [
+        "names",
+        "neighbours",
+        "points",
+        "toc",
+        "ist"
+      ]
+    },
+    {
+      "sheet": "2. Physical Divisions",
+      "title": "Physical Divisions",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "South and Central India",
+      "title": "South and Central India",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "3. States Union Territories of ",
+      "title": "States & Union Territories",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "4. Species-Tribes",
+      "title": "Species-Tribes",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "5. Languages",
+      "title": "Languages",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "6. Drainage System",
+      "title": "Drainage System",
+      "group": "India",
+      "mode": "india",
+      "layers": [
+        "names",
+        "neighbours",
+        "rivers"
+      ]
+    },
+    {
+      "sheet": "The South",
+      "title": "The South",
+      "group": "India",
+      "mode": "india",
+      "layers": [
+        "names",
+        "neighbours",
+        "rivers"
+      ]
+    },
+    {
+      "sheet": "Bank of Rivers",
+      "title": "Bank of Rivers",
+      "group": "India",
+      "mode": "india",
+      "layers": [
+        "names",
+        "neighbours",
+        "rivers"
+      ]
+    },
+    {
+      "sheet": "Climate",
+      "title": "Climate",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "Natural Disasters",
+      "title": "Natural Disasters",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "Soils",
+      "title": "Soils",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "Natural Vegetation",
+      "title": "Natural Vegetation",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "Irrigation and Canals",
+      "title": "Irrigation and Canals",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "Multi-Purpose River Valley Proj",
+      "title": "Multi-Purpose River Valley Projects",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "vii.Tehri Dam Project",
+      "title": "Tehri Dam Project",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "Green Revolution",
+      "title": "Green Revolution",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "Food Crops",
+      "title": "Food Crops",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "Plantation Crops",
+      "title": "Plantation Crops",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "Jhuming Agriculture",
+      "title": "Jhuming Agriculture",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "Agriculture - Miscellaneous",
+      "title": "Agriculture - Miscellaneous",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "Animal Husbandry",
+      "title": "Animal Husbandry",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "Mineral Resources",
+      "title": "Mineral Resources",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "E. Miscellaneous - Minerals",
+      "title": "E. Miscellaneous - Minerals",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "Electrical Energy",
+      "title": "Electrical Energy",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "Industry",
+      "title": "Industry",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "Research Centres of India -Firs",
+      "title": "Research Centres of India",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "Industrial Research (CSIR)",
+      "title": "Industrial Research (CSIR)",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "Transport",
+      "title": "Transport",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "Tourism",
+      "title": "Tourism",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "Miscellaneous",
+      "title": "Miscellaneous",
+      "group": "India",
+      "mode": "india",
+      "layers": []
+    },
+    {
+      "sheet": "The Universe",
+      "title": "The Universe",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Earth",
+      "title": "The Earth",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "Equatorial Countries",
+      "title": "Equatorial Countries",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "Rocks",
+      "title": "Rocks",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Volcano",
+      "title": "The Volcano",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Earthquake",
+      "title": "The Earthquake",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Continents",
+      "title": "The Continents",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The World Mountain",
+      "title": "The World Mountain",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Plateaus",
+      "title": "The Plateaus",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Valley -A valley is a low a",
+      "title": "Valleys",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Arid Regions- Deserts",
+      "title": "Arid Regions & Deserts",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Grasslands",
+      "title": "The Grasslands",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "Countries and their Borders",
+      "title": "Countries and their Borders",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "Dependent Territories",
+      "title": "Dependent Territories",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Land-Locked Countries",
+      "title": "The Land-Locked Countries",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "International Border Lines",
+      "title": "International Border Lines",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "Capital Cities of the World -Sl",
+      "title": "Capital Cities of the World",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "World Towns",
+      "title": "World Towns",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "Geographical Sobriquets",
+      "title": "Geographical Sobriquets",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Hydrosphere",
+      "title": "The Hydrosphere",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "Important Seas of the World In ",
+      "title": "Important Seas of the World",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "Salinity of the Ocean",
+      "title": "Salinity of the Ocean",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "High Tide, Low Tide",
+      "title": "High Tide, Low Tide",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Oceanic Trenches",
+      "title": "The Oceanic Trenches",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "Rivers of the World -River is k",
+      "title": "Rivers of the World",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "Towns and Cities along the Bank",
+      "title": "Towns & Cities along River Banks",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "Landforms by River",
+      "title": "Landforms by River",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Islands",
+      "title": "The Islands",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Lakes and Water Falls",
+      "title": "The Lakes and Water Falls",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Straits",
+      "title": "The Straits",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Canals",
+      "title": "The Canals",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Important Dams of the World",
+      "title": "The Important Dams of the World",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Coral Reefs",
+      "title": "The Coral Reefs",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Insolation",
+      "title": "The Insolation",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Cyclones",
+      "title": "The Cyclones",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Humidity",
+      "title": "The Humidity",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Atmospheric Pressure",
+      "title": "The Atmospheric Pressure",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "Clouds",
+      "title": "Clouds",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Winds",
+      "title": "The Winds",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Local Winds",
+      "title": "The Local Winds",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Forests",
+      "title": "The Forests",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The World Climate",
+      "title": "The World Climate",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Soil",
+      "title": "The Soil",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Major Tribes of the World -",
+      "title": "Major Tribes of the World",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Languages",
+      "title": "The Languages",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "Economic Geography",
+      "title": "Economic Geography",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Minerals",
+      "title": "The Minerals",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "Mineral- Miscellaneous",
+      "title": "Mineral- Miscellaneous",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Transport",
+      "title": "The Transport",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Ports and Harbours",
+      "title": "The Ports and Harbours",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    },
+    {
+      "sheet": "The Mapping",
+      "title": "The Mapping",
+      "group": "World",
+      "mode": "world",
+      "layers": []
+    }
+  ]
+}
