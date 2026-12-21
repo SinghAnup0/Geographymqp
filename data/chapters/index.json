@@ -1,0 +1,676 @@
+[
+ {
+  "id": "01-general-introduction",
+  "title": "General Introduction",
+  "group": "India",
+  "mode": "india",
+  "layers": [
+   "names",
+   "neighbours",
+   "points",
+   "toc",
+   "ist"
+  ],
+  "count": 54
+ },
+ {
+  "id": "02-physical-divisions",
+  "title": "Physical Divisions",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 51
+ },
+ {
+  "id": "03-south-and-central-india",
+  "title": "South and Central India",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 153
+ },
+ {
+  "id": "04-states-union-territories",
+  "title": "States & Union Territories",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 60
+ },
+ {
+  "id": "05-species-tribes",
+  "title": "Species-Tribes",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 81
+ },
+ {
+  "id": "06-languages",
+  "title": "Languages",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 8
+ },
+ {
+  "id": "07-drainage-system",
+  "title": "Drainage System",
+  "group": "India",
+  "mode": "india",
+  "layers": [
+   "names",
+   "neighbours",
+   "rivers"
+  ],
+  "count": 44
+ },
+ {
+  "id": "08-the-south",
+  "title": "The South",
+  "group": "India",
+  "mode": "india",
+  "layers": [
+   "names",
+   "neighbours",
+   "rivers"
+  ],
+  "count": 95
+ },
+ {
+  "id": "09-bank-of-rivers",
+  "title": "Bank of Rivers",
+  "group": "India",
+  "mode": "india",
+  "layers": [
+   "names",
+   "neighbours",
+   "rivers"
+  ],
+  "count": 51
+ },
+ {
+  "id": "10-climate",
+  "title": "Climate",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 58
+ },
+ {
+  "id": "11-natural-disasters",
+  "title": "Natural Disasters",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 17
+ },
+ {
+  "id": "12-soils",
+  "title": "Soils",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 61
+ },
+ {
+  "id": "13-natural-vegetation",
+  "title": "Natural Vegetation",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 29
+ },
+ {
+  "id": "14-irrigation-and-canals",
+  "title": "Irrigation and Canals",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 35
+ },
+ {
+  "id": "15-multi-purpose-river-valley-projects",
+  "title": "Multi-Purpose River Valley Projects",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 29
+ },
+ {
+  "id": "16-tehri-dam-project",
+  "title": "Tehri Dam Project",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 99
+ },
+ {
+  "id": "17-green-revolution",
+  "title": "Green Revolution",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 26
+ },
+ {
+  "id": "18-food-crops",
+  "title": "Food Crops",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 159
+ },
+ {
+  "id": "19-plantation-crops",
+  "title": "Plantation Crops",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 43
+ },
+ {
+  "id": "20-jhuming-agriculture",
+  "title": "Jhuming Agriculture",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 6
+ },
+ {
+  "id": "21-agriculture-miscellaneous",
+  "title": "Agriculture - Miscellaneous",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 87
+ },
+ {
+  "id": "22-animal-husbandry",
+  "title": "Animal Husbandry",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 17
+ },
+ {
+  "id": "23-mineral-resources",
+  "title": "Mineral Resources",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 128
+ },
+ {
+  "id": "24-e-miscellaneous-minerals",
+  "title": "E. Miscellaneous - Minerals",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 53
+ },
+ {
+  "id": "25-electrical-energy",
+  "title": "Electrical Energy",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 61
+ },
+ {
+  "id": "26-industry",
+  "title": "Industry",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 87
+ },
+ {
+  "id": "27-research-centres-of-india",
+  "title": "Research Centres of India",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 4
+ },
+ {
+  "id": "28-industrial-research-csir",
+  "title": "Industrial Research (CSIR)",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 44
+ },
+ {
+  "id": "29-transport",
+  "title": "Transport",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 116
+ },
+ {
+  "id": "30-tourism",
+  "title": "Tourism",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 10
+ },
+ {
+  "id": "31-miscellaneous",
+  "title": "Miscellaneous",
+  "group": "India",
+  "mode": "india",
+  "layers": [],
+  "count": 94
+ },
+ {
+  "id": "32-the-universe",
+  "title": "The Universe",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 139
+ },
+ {
+  "id": "33-the-earth",
+  "title": "The Earth",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 32
+ },
+ {
+  "id": "34-equatorial-countries",
+  "title": "Equatorial Countries",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 35
+ },
+ {
+  "id": "35-rocks",
+  "title": "Rocks",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 7
+ },
+ {
+  "id": "36-the-volcano",
+  "title": "The Volcano",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 23
+ },
+ {
+  "id": "37-the-earthquake",
+  "title": "The Earthquake",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 10
+ },
+ {
+  "id": "38-the-continents",
+  "title": "The Continents",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 21
+ },
+ {
+  "id": "39-the-world-mountain",
+  "title": "The World Mountain",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 35
+ },
+ {
+  "id": "40-the-plateaus",
+  "title": "The Plateaus",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 1
+ },
+ {
+  "id": "41-valleys",
+  "title": "Valleys",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 10
+ },
+ {
+  "id": "42-arid-regions-deserts",
+  "title": "Arid Regions & Deserts",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 25
+ },
+ {
+  "id": "43-the-grasslands",
+  "title": "The Grasslands",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 11
+ },
+ {
+  "id": "44-countries-and-their-borders",
+  "title": "Countries and their Borders",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 26
+ },
+ {
+  "id": "45-dependent-territories",
+  "title": "Dependent Territories",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 4
+ },
+ {
+  "id": "46-the-land-locked-countries",
+  "title": "The Land-Locked Countries",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 13
+ },
+ {
+  "id": "47-international-border-lines",
+  "title": "International Border Lines",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 10
+ },
+ {
+  "id": "48-capital-cities-of-the-world",
+  "title": "Capital Cities of the World",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 28
+ },
+ {
+  "id": "49-world-towns",
+  "title": "World Towns",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 22
+ },
+ {
+  "id": "50-geographical-sobriquets",
+  "title": "Geographical Sobriquets",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 19
+ },
+ {
+  "id": "51-the-hydrosphere",
+  "title": "The Hydrosphere",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 13
+ },
+ {
+  "id": "52-important-seas-of-the-world",
+  "title": "Important Seas of the World",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 37
+ },
+ {
+  "id": "53-salinity-of-the-ocean",
+  "title": "Salinity of the Ocean",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 8
+ },
+ {
+  "id": "54-high-tide-low-tide",
+  "title": "High Tide, Low Tide",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 7
+ },
+ {
+  "id": "55-the-oceanic-trenches",
+  "title": "The Oceanic Trenches",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 3
+ },
+ {
+  "id": "56-rivers-of-the-world",
+  "title": "Rivers of the World",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 32
+ },
+ {
+  "id": "57-towns-cities-along-river-banks",
+  "title": "Towns & Cities along River Banks",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 16
+ },
+ {
+  "id": "58-landforms-by-river",
+  "title": "Landforms by River",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 3
+ },
+ {
+  "id": "59-the-islands",
+  "title": "The Islands",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 34
+ },
+ {
+  "id": "60-the-lakes-and-water-falls",
+  "title": "The Lakes and Water Falls",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 19
+ },
+ {
+  "id": "61-the-straits",
+  "title": "The Straits",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 20
+ },
+ {
+  "id": "62-the-canals",
+  "title": "The Canals",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 11
+ },
+ {
+  "id": "63-the-important-dams-of-the-world",
+  "title": "The Important Dams of the World",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 9
+ },
+ {
+  "id": "64-the-coral-reefs",
+  "title": "The Coral Reefs",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 22
+ },
+ {
+  "id": "65-the-insolation",
+  "title": "The Insolation",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 2
+ },
+ {
+  "id": "66-the-cyclones",
+  "title": "The Cyclones",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 23
+ },
+ {
+  "id": "67-the-humidity",
+  "title": "The Humidity",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 4
+ },
+ {
+  "id": "68-the-atmospheric-pressure",
+  "title": "The Atmospheric Pressure",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 1
+ },
+ {
+  "id": "69-clouds",
+  "title": "Clouds",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 2
+ },
+ {
+  "id": "70-the-winds",
+  "title": "The Winds",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 13
+ },
+ {
+  "id": "71-the-local-winds",
+  "title": "The Local Winds",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 10
+ },
+ {
+  "id": "72-the-forests",
+  "title": "The Forests",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 24
+ },
+ {
+  "id": "73-the-world-climate",
+  "title": "The World Climate",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 32
+ },
+ {
+  "id": "74-the-soil",
+  "title": "The Soil",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 9
+ },
+ {
+  "id": "75-major-tribes-of-the-world",
+  "title": "Major Tribes of the World",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 32
+ },
+ {
+  "id": "76-the-languages",
+  "title": "The Languages",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 12
+ },
+ {
+  "id": "77-economic-geography",
+  "title": "Economic Geography",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 90
+ },
+ {
+  "id": "78-the-minerals",
+  "title": "The Minerals",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 65
+ },
+ {
+  "id": "79-mineral-miscellaneous",
+  "title": "Mineral- Miscellaneous",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 64
+ },
+ {
+  "id": "80-the-transport",
+  "title": "The Transport",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 10
+ },
+ {
+  "id": "81-the-ports-and-harbours",
+  "title": "The Ports and Harbours",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 15
+ },
+ {
+  "id": "82-the-mapping",
+  "title": "The Mapping",
+  "group": "World",
+  "mode": "world",
+  "layers": [],
+  "count": 6
+ }
+]
